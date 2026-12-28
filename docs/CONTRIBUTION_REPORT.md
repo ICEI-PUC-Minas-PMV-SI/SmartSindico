@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 21/12/2026 00:06
+**Última atualização:** 28/12/2026 00:06
 
 ---
 
@@ -9,24 +9,20 @@
 | Aluno                |   Commits |   Linhas+ |   Linhas- |   Arquivos |   Docs Commits |   Docs Arquivos |
 |----------------------|-----------|-----------|-----------|------------|----------------|-----------------|
 | LeandroAugustoSantos |         8 |      2200 |        30 |         45 |              8 |              13 |
-| github-actions[bot]  |        47 |       234 |       208 |          3 |             47 |               1 |
+| github-actions[bot]  |        48 |       244 |       214 |          3 |             48 |               1 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-12-14**: github-actions[bot]: 1
+**2026-12-14**: github-actions[bot]: 2
 
-**2026-12-07**: github-actions[bot]: 1
-
-**2026-11-30**: github-actions[bot]: 1
+**2026-11-30**: github-actions[bot]: 2
 
 **2026-11-23**: github-actions[bot]: 1
 
 **2026-11-16**: github-actions[bot]: 1
 
-**2026-11-09**: github-actions[bot]: 1
-
-**2026-11-02**: github-actions[bot]: 1
+**2026-11-02**: github-actions[bot]: 2
 
 **2026-10-26**: github-actions[bot]: 1
 
@@ -57,8 +53,6 @@
 **2026-07-20**: github-actions[bot]: 1
 
 **2026-07-13**: github-actions[bot]: 1
-
-**2026-07-06**: github-actions[bot]: 1
 
 
 
